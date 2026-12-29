@@ -10,6 +10,8 @@ My focus is turning operational problems into reliable, maintainable solutions t
 
 ## Selected projects
 
+**Serenity Soule is my own independently founded venture.** I created the business concept, business model, content and entire digital ecosystem myself, as founder and sole developer.
+
 | Project | Focus |
 |---|---|
 | [Serenity Soule ERP](https://github.com/alexlangenderfer/professional-portfolio/blob/main/case-studies/serenity-erp.md) | Full-stack business application, inventory and operational workflows |
@@ -18,7 +20,7 @@ My focus is turning operational problems into reliable, maintainable solutions t
 | [Serenity Soule Website](https://github.com/alexlangenderfer/professional-portfolio/blob/main/case-studies/serenity-website.md) | Frontend development, information architecture and content |
 | [Professional systems and automation](https://github.com/alexlangenderfer/professional-portfolio/blob/main/case-studies/professional-systems.md) | ETL, document auditing, billing workflows and operational reporting |
 
-I independently conceived and developed the Serenity Soule venture, including the business model, content, and applications. The linked case studies document my work while keeping private source code and confidential information protected.
+The Serenity Soule case studies showcase my entrepreneurial and technical work, not client work. Private source code and confidential information remain protected.
 
 ## Technical focus
 
